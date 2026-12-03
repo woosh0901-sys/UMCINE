@@ -28,7 +28,7 @@ export function MovieListPage() {
     <div className="min-h-[calc(100vh-148px)] w-full bg-[#F6F7F9]">
       <main className="mx-auto flex w-full max-w-[1440px] flex-col gap-[20px] px-5 py-[24px] sm:px-8 lg:px-[80px]">
         <h1 className="m-0 font-['Pretendard'] text-[32px] font-bold leading-tight tracking-[-1.71px] text-[#17191E] sm:text-[38px]">
-          영화 목록
+          지금 인기 있는 영화
         </h1>
 
         {moviesQuery.isPending ? (
